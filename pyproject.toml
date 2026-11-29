@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "python_tsp"
 version = "0.5.0"
 description = "Library to solve the Traveling Salesperson Problem in pure Python."
-readme = "README_pypi.rst"
+readme = "README_pypi.md"
 authors = [
     {name = "Fillipe Goulart", email = "fillipe.gsm@tutanota.com"},
     {name = "Luan Leonardo"},
